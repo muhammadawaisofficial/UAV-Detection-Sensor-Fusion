@@ -1,0 +1,82 @@
+=================================================================
+  MULTI-SENSOR DRONE DETECTION - FUSION LOG
+  Generated: 2026-03-16 10:54:02
+=================================================================
+
+  Scenario    : Scenario 1: Clear Day - Drone Present
+  Ground truth: Drone Present
+  Radar confidence   : 0.8728
+  Optical confidence : 0.8396
+  Acoustic confidence: 0.7111
+  Fused score        : 0.8208
+  Final decision     : Drone Present
+  Decision confidence: High
+  Verdict            : CORRECT
+
+-----------------------------------------------------------------
+
+  Scenario    : Scenario 2: No Drone - Quiet Environment
+  Ground truth: No Drone
+  Radar confidence   : 0.0898
+  Optical confidence : 0.1056
+  Acoustic confidence: 0.0687
+  Fused score        : 0.0901
+  Final decision     : No Drone
+  Decision confidence: High
+  Verdict            : CORRECT
+
+-----------------------------------------------------------------
+
+  Scenario    : Scenario 3: Night Flight - Drone Present
+  Ground truth: Drone Present
+  Radar confidence   : 0.8757
+  Optical confidence : 0.2911
+  Acoustic confidence: 0.6574
+  Fused score        : 0.6165
+  Final decision     : Drone Present
+  Decision confidence: Low
+  Verdict            : CORRECT
+
+-----------------------------------------------------------------
+
+  Scenario    : Scenario 4: Noisy + Rainy - Uncertain
+  Ground truth: Drone Present
+  Radar confidence   : 0.7925
+  Optical confidence : 0.7927
+  Acoustic confidence: 0.2062
+  Fused score        : 0.6460
+  Final decision     : Drone Present
+  Decision confidence: Low
+  Verdict            : CORRECT
+
+-----------------------------------------------------------------
+
+  Scenario    : Scenario 5: Radar Blocked - No Drone
+  Ground truth: No Drone
+  Radar confidence   : 0.1834
+  Optical confidence : 0.1459
+  Acoustic confidence: 0.1282
+  Fused score        : 0.1565
+  Final decision     : No Drone
+  Decision confidence: High
+  Verdict            : CORRECT
+
+-----------------------------------------------------------------
+
+  Scenario    : Scenario 6: Foggy Conditions - Drone Present
+  Ground truth: Drone Present
+  Radar confidence   : 0.889
+  Optical confidence : 0.779
+  Acoustic confidence: 0.6596
+  Fused score        : 0.7932
+  Final decision     : Drone Present
+  Decision confidence: High
+  Verdict            : CORRECT
+
+-----------------------------------------------------------------
+
+  SUMMARY
+  Total scenarios run : 6
+  Drone Present       : 4
+  No Drone            : 2
+  Uncertain           : 0

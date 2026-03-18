@@ -1,0 +1,14 @@
+# UAV 3-Class Dataset
+# Converted from single-class drone dataset
+path: E:\Projects\UAV Object Detection System\task1_detection\dataset_3class
+
+train: images/train
+val: images/valid
+test: images/test
+
+nc: 3
+
+names:
+  0: Quadcopter
+  1: Fixed-wing UAV
+  2: FPV Drone

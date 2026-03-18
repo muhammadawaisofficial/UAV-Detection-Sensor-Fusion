@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+task1_detection/dataset/
+task1_detection/runs/
+.DS_Store
